@@ -1,0 +1,241 @@
+{
+  "description": "20 synthetic labels; \"removed\" lists elements deliberately removed (ground truth for eval). All brands/businesses made up.",
+  "fixtures": [
+    {
+      "id": "label-01",
+      "name": "Complete granola",
+      "removed": [],
+      "answers": {
+        "productType": "packaged-food",
+        "smallBusinessLowVolume": "no"
+      },
+      "text": "Honey Oat Granola\nNet Wt 12 oz (340 g)\nIngredients: rolled oats, honey, almonds, whey, sunflower oil, sea salt\nContains: Almonds (tree nuts), Milk.\nNutrition Facts\nServing size 30g Calories 140 Total Fat 5g Sodium 85mg Total Carbohydrate 21g Dietary Fiber 3g Total Sugars 8g Protein 4g\nDistributed by Sunny Acres Foods LLC, Atlanta, GA 30303"
+    },
+    {
+      "id": "label-02",
+      "name": "Complete peanut sauce",
+      "removed": [],
+      "answers": {
+        "productType": "packaged-food",
+        "smallBusinessLowVolume": "no"
+      },
+      "text": "Spicy Peanut Sauce\nNet Wt 10 oz (283 g)\nIngredients: peanuts, tamari, lime juice, cane sugar, chili\nContains: Peanut, Soy.\nNutrition Facts\nServing size 30g Calories 140 Total Fat 5g Sodium 85mg Total Carbohydrate 21g Dietary Fiber 3g Total Sugars 8g Protein 4g\nManufactured by Riverbend Pantry Inc., Asheville, NC 28801"
+    },
+    {
+      "id": "label-03",
+      "name": "Complete cheese crackers",
+      "removed": [],
+      "answers": {
+        "productType": "packaged-food",
+        "smallBusinessLowVolume": "no"
+      },
+      "text": "Cheddar Cheese Crackers\nNet Wt 8 oz (227 g)\nIngredients: wheat flour, cheddar cheese, sunflower oil, salt\nContains: Wheat, Milk.\nNutrition Facts\nServing size 30g Calories 140 Total Fat 5g Sodium 85mg Total Carbohydrate 21g Dietary Fiber 3g Total Sugars 8g Protein 4g\nDistributed by Sunny Acres Foods LLC, Atlanta, GA 30303"
+    },
+    {
+      "id": "label-04",
+      "name": "Identity removed: trail mix",
+      "removed": [
+        "identity"
+      ],
+      "answers": {
+        "productType": "packaged-food",
+        "smallBusinessLowVolume": "no"
+      },
+      "text": "Net Wt 14 oz (397 g)\nIngredients: peanuts, raisins, almonds, sunflower seeds\nContains: Peanut, Almonds (tree nuts).\nNutrition Facts\nServing size 30g Calories 140 Total Fat 5g Sodium 85mg Total Carbohydrate 21g Dietary Fiber 3g Total Sugars 8g Protein 4g\nDistributed by Sunny Acres Foods LLC, Atlanta, GA 30303"
+    },
+    {
+      "id": "label-05",
+      "name": "Identity removed: jam",
+      "removed": [
+        "identity"
+      ],
+      "answers": {
+        "productType": "packaged-food",
+        "smallBusinessLowVolume": "no"
+      },
+      "text": "Net Wt 9 oz (255 g)\nIngredients: strawberries, cane sugar, pectin, lemon juice\nNutrition Facts\nServing size 30g Calories 140 Total Fat 5g Sodium 85mg Total Carbohydrate 21g Dietary Fiber 3g Total Sugars 8g Protein 4g\nManufactured by Riverbend Pantry Inc., Asheville, NC 28801"
+    },
+    {
+      "id": "label-06",
+      "name": "Net quantity removed: soup",
+      "removed": [
+        "netQuantity"
+      ],
+      "answers": {
+        "productType": "packaged-food",
+        "smallBusinessLowVolume": "no"
+      },
+      "text": "Creamy Tomato Soup\nIngredients: tomatoes, cream, basil, sea salt\nContains: Milk.\nNutrition Facts\nServing size 30g Calories 140 Total Fat 5g Sodium 85mg Total Carbohydrate 21g Dietary Fiber 3g Total Sugars 8g Protein 4g\nDistributed by Sunny Acres Foods LLC, Atlanta, GA 30303"
+    },
+    {
+      "id": "label-07",
+      "name": "Net quantity removed: oat bars",
+      "removed": [
+        "netQuantity"
+      ],
+      "answers": {
+        "productType": "packaged-food",
+        "smallBusinessLowVolume": "no"
+      },
+      "text": "Peanut Oat Bars\nIngredients: rolled oats, peanut butter, honey, cinnamon\nContains: Peanut.\nNutrition Facts\nServing size 30g Calories 140 Total Fat 5g Sodium 85mg Total Carbohydrate 21g Dietary Fiber 3g Total Sugars 8g Protein 4g\nManufactured by Riverbend Pantry Inc., Asheville, NC 28801"
+    },
+    {
+      "id": "label-08",
+      "name": "Ingredients removed: cookies",
+      "removed": [
+        "ingredients"
+      ],
+      "answers": {
+        "productType": "packaged-food",
+        "smallBusinessLowVolume": "no"
+      },
+      "text": "Chocolate Chip Cookies\nNet Wt 11 oz (312 g)\nContains: Wheat, Milk, Egg.\nNutrition Facts\nServing size 30g Calories 140 Total Fat 5g Sodium 85mg Total Carbohydrate 21g Dietary Fiber 3g Total Sugars 8g Protein 4g\nDistributed by Sunny Acres Foods LLC, Atlanta, GA 30303"
+    },
+    {
+      "id": "label-09",
+      "name": "Ingredients removed: marinara",
+      "removed": [
+        "ingredients"
+      ],
+      "answers": {
+        "productType": "packaged-food",
+        "smallBusinessLowVolume": "no"
+      },
+      "text": "Roasted Garlic Marinara\nNet Wt 24 oz (680 g)\nContains: Milk.\nNutrition Facts\nServing size 30g Calories 140 Total Fat 5g Sodium 85mg Total Carbohydrate 21g Dietary Fiber 3g Total Sugars 8g Protein 4g\nManufactured by Riverbend Pantry Inc., Asheville, NC 28801"
+    },
+    {
+      "id": "label-10",
+      "name": "Ingredients removed: pancake mix",
+      "removed": [
+        "ingredients"
+      ],
+      "answers": {
+        "productType": "packaged-food",
+        "smallBusinessLowVolume": "no"
+      },
+      "text": "Buttermilk Pancake Mix\nNet Wt 32 oz (907 g)\nContains: Wheat, Milk, Egg.\nNutrition Facts\nServing size 30g Calories 140 Total Fat 5g Sodium 85mg Total Carbohydrate 21g Dietary Fiber 3g Total Sugars 8g Protein 4g\nDistributed by Sunny Acres Foods LLC, Atlanta, GA 30303"
+    },
+    {
+      "id": "label-11",
+      "name": "Allergen declaration removed: protein bar (whey)",
+      "removed": [
+        "allergens"
+      ],
+      "answers": {
+        "productType": "packaged-food",
+        "smallBusinessLowVolume": "no"
+      },
+      "text": "Cocoa Protein Bar\nNet Wt 2.1 oz (60 g)\nIngredients: dates, almonds, whey, cocoa, sea salt\nNutrition Facts\nServing size 30g Calories 140 Total Fat 5g Sodium 85mg Total Carbohydrate 21g Dietary Fiber 3g Total Sugars 8g Protein 4g\nDistributed by Sunny Acres Foods LLC, Atlanta, GA 30303"
+    },
+    {
+      "id": "label-12",
+      "name": "Allergen declaration removed: hummus (tahini/sesame)",
+      "removed": [
+        "allergens"
+      ],
+      "answers": {
+        "productType": "packaged-food",
+        "smallBusinessLowVolume": "no"
+      },
+      "text": "Classic Hummus\nNet Wt 10 oz (283 g)\nIngredients: chickpeas, tahini, lemon juice, garlic, sea salt\nNutrition Facts\nServing size 30g Calories 140 Total Fat 5g Sodium 85mg Total Carbohydrate 21g Dietary Fiber 3g Total Sugars 8g Protein 4g\nManufactured by Riverbend Pantry Inc., Asheville, NC 28801"
+    },
+    {
+      "id": "label-13",
+      "name": "Allergen declaration removed: cake mix (albumin, casein)",
+      "removed": [
+        "allergens"
+      ],
+      "answers": {
+        "productType": "packaged-food",
+        "smallBusinessLowVolume": "no"
+      },
+      "text": "Vanilla Cake Mix\nNet Wt 15 oz (425 g)\nIngredients: wheat flour, cane sugar, albumin, casein, baking powder\nNutrition Facts\nServing size 30g Calories 140 Total Fat 5g Sodium 85mg Total Carbohydrate 21g Dietary Fiber 3g Total Sugars 8g Protein 4g\nDistributed by Sunny Acres Foods LLC, Atlanta, GA 30303"
+    },
+    {
+      "id": "label-14",
+      "name": "Allergen declaration removed: curry paste (fish sauce)",
+      "removed": [
+        "allergens"
+      ],
+      "answers": {
+        "productType": "packaged-food",
+        "smallBusinessLowVolume": "no"
+      },
+      "text": "Red Curry Paste\nNet Wt 4 oz (113 g)\nIngredients: red chili, fish sauce, garlic, lemongrass, salt\nNutrition Facts\nServing size 30g Calories 140 Total Fat 5g Sodium 85mg Total Carbohydrate 21g Dietary Fiber 3g Total Sugars 8g Protein 4g\nManufactured by Riverbend Pantry Inc., Asheville, NC 28801"
+    },
+    {
+      "id": "label-15",
+      "name": "Nutrition removed: salsa",
+      "removed": [
+        "nutrition"
+      ],
+      "answers": {
+        "productType": "packaged-food",
+        "smallBusinessLowVolume": "no"
+      },
+      "text": "Smoky Tomato Salsa\nNet Wt 16 oz (454 g)\nIngredients: tomatoes, onions, jalapeno peppers, salt, lime juice\nDistributed by Sunny Acres Foods LLC, Atlanta, GA 30303"
+    },
+    {
+      "id": "label-16",
+      "name": "Nutrition removed: pickles",
+      "removed": [
+        "nutrition"
+      ],
+      "answers": {
+        "productType": "packaged-food",
+        "smallBusinessLowVolume": "no"
+      },
+      "text": "Dill Pickle Spears\nNet Wt 24 oz (680 g)\nIngredients: cucumbers, water, vinegar, salt, dill\nManufactured by Riverbend Pantry Inc., Asheville, NC 28801"
+    },
+    {
+      "id": "label-17",
+      "name": "Business removed: apple butter",
+      "removed": [
+        "business"
+      ],
+      "answers": {
+        "productType": "packaged-food",
+        "smallBusinessLowVolume": "no"
+      },
+      "text": "Spiced Apple Butter\nNet Wt 8 oz (227 g)\nIngredients: apples, cane sugar, cinnamon, cloves\nNutrition Facts\nServing size 30g Calories 140 Total Fat 5g Sodium 85mg Total Carbohydrate 21g Dietary Fiber 3g Total Sugars 8g Protein 4g"
+    },
+    {
+      "id": "label-18",
+      "name": "Business removed: roasted almonds",
+      "removed": [
+        "business"
+      ],
+      "answers": {
+        "productType": "packaged-food",
+        "smallBusinessLowVolume": "no"
+      },
+      "text": "Roasted Almonds\nNet Wt 6 oz (170 g)\nIngredients: almonds, sea salt\nContains: Almonds (tree nuts).\nNutrition Facts\nServing size 30g Calories 140 Total Fat 5g Sodium 85mg Total Carbohydrate 21g Dietary Fiber 3g Total Sugars 8g Protein 4g"
+    },
+    {
+      "id": "label-19",
+      "name": "Identity + net quantity removed: spice blend",
+      "removed": [
+        "identity",
+        "netQuantity"
+      ],
+      "answers": {
+        "productType": "packaged-food",
+        "smallBusinessLowVolume": "no"
+      },
+      "text": "Ingredients: sesame seeds, garlic, onion, sea salt\nContains: Sesame.\nNutrition Facts\nServing size 30g Calories 140 Total Fat 5g Sodium 85mg Total Carbohydrate 21g Dietary Fiber 3g Total Sugars 8g Protein 4g\nDistributed by Sunny Acres Foods LLC, Atlanta, GA 30303"
+    },
+    {
+      "id": "label-20",
+      "name": "Allergen + nutrition removed: smoothie mix (whey)",
+      "removed": [
+        "allergens",
+        "nutrition"
+      ],
+      "answers": {
+        "productType": "packaged-food",
+        "smallBusinessLowVolume": "no"
+      },
+      "text": "Banana Cocoa Smoothie Mix\nNet Wt 12 oz (340 g)\nIngredients: whey, cocoa, cane sugar, banana powder\nManufactured by Riverbend Pantry Inc., Asheville, NC 28801"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Food Label Compliance Checker</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<main>
+  <h1>Food label compliance checker</h1>
+  <p class="sub">For small US packaged-food makers checking a draft label against
+  21 CFR Part 101 presence requirements. Every finding cites the exact rule.</p>
+  <p class="disclaimer"><b>Not legal advice.</b> Educational presence check only —
+  verify against current FDA guidance and a qualified reviewer before selling.</p>
+  <p id="mode" class="mode">Checking server mode…</p>
+
+  <section>
+    <h2>1. Exemption &amp; scope questions (first)</h2>
+    <fieldset>
+      <legend>What kind of product is this?</legend>
+      <label><input type="radio" name="productType" value="packaged-food" checked> Packaged food (FDA)</label>
+      <label><input type="radio" name="productType" value="supplement"> Dietary supplement — out of scope here</label>
+      <label><input type="radio" name="productType" value="meat-poultry"> Meat / poultry — out of scope here (USDA FSIS)</label>
+      <label><input type="radio" name="productType" value="other"> Other / not sure</label>
+    </fieldset>
+    <fieldset>
+      <legend>Might a small-business / low-volume nutrition-labeling exemption apply?</legend>
+      <label><input type="radio" name="exemption" value="yes"> Yes, possibly</label>
+      <label><input type="radio" name="exemption" value="no"> No</label>
+      <label><input type="radio" name="exemption" value="unsure" checked> Not sure</label>
+    </fieldset>
+    <p class="hint">Exemptions can make a “missing” Nutrition Facts panel lawful
+    (21 CFR 101.9(j) / 101.100) — eligibility must be verified, and nutrient/health
+    claims can void an exemption. Meat/poultry and supplements follow different rules.</p>
+  </section>
+
+  <section>
+    <h2>2. Upload a label photo</h2>
+    <input id="photo" type="file" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp">
+    <p class="hint">JPG, PNG, or WebP, up to 5 MB. Photograph all panels flat, in focus,
+    filling the frame. Poor photos need a retake — the checker will prompt you.</p>
+    <img id="preview" alt="Label photo preview" hidden>
+    <button id="extract" type="button" disabled>Extract label text</button>
+    <p id="extractNotice" class="hint" role="status"></p>
+    <label for="sample">…or pick a synthetic DEMO sample label:</label>
+    <select id="sample"><option value="">— choose a sample —</option></select>
+  </section>
+
+  <section>
+    <h2>3. Correct the extracted text</h2>
+    <textarea id="labelText" rows="12" placeholder="Label text will appear here. Type or paste it manually if extraction is in DEMO/STUB mode. Fix any misread words before checking."></textarea>
+    <button id="check" type="button">Check label</button>
+  </section>
+
+  <section id="results" hidden>
+    <h2>4. Findings</h2>
+    <p id="summary"></p>
+    <div id="warnings"></div>
+    <div id="findings"></div>
+    <button id="downloadMd" type="button">Download report (.md)</button>
+    <button id="downloadHtml" type="button">Download report (.html)</button>
+    <p class="disclaimer">Not legal advice. “Unsure” means a human must review that item.</p>
+  </section>
+  <p id="error" class="error" role="alert"></p>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>

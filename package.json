@@ -1,0 +1,1 @@
+{"description":"Food label compliance checker (PRD 3): photo/manual label text -> cited 21 CFR Part 101 presence findings. Zero-dependency Node 24, $0 MVP, synthetic demo data.","engines":{"node":">=24"},"name":"food-label-compliance-checker","private":true,"scripts":{"eval":"node eval/run-eval.js","start":"node src/server.js","test":"node --test"},"version":"0.1.0"}
